@@ -116,6 +116,7 @@ AR_OBJS = \
   $O/HandlerCont.o \
   $O/HfsHandler.o \
   $O/IhexHandler.o \
+  $O/JamHandler.o \
   $O/LpHandler.o \
   $O/LzhHandler.o \
   $O/LzmaHandler.o \

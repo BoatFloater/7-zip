@@ -79,6 +79,7 @@ AR_OBJS = \
   $O\HandlerCont.obj \
   $O\HfsHandler.obj \
   $O\IhexHandler.obj \
+  $O\JamHandler.obj \
   $O\LpHandler.obj \
   $O\LzhHandler.obj \
   $O\LzmaHandler.obj \

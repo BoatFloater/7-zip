@@ -538,6 +538,8 @@ $O/HfsHandler.o: ../../Archive/HfsHandler.cpp
 	$(CXX) $(CXXFLAGS) $<
 $O/IhexHandler.o: ../../Archive/IhexHandler.cpp
 	$(CXX) $(CXXFLAGS) $<
+$O/JamHandler.o: ../../Archive/JamHandler.cpp
+	$(CXX) $(CXXFLAGS) $<
 $O/LpHandler.o: ../../Archive/LpHandler.cpp
 	$(CXX) $(CXXFLAGS) $<
 $O/LvmHandler.o: ../../Archive/LvmHandler.cpp

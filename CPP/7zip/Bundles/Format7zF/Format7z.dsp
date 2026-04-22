@@ -3043,6 +3043,10 @@ SOURCE=..\..\Archive\IhexHandler.cpp
 # End Source File
 # Begin Source File
 
+SOURCE=..\..\Archive\JamHandler.cpp
+# End Source File
+# Begin Source File
+
 SOURCE=..\..\Archive\LpHandler.cpp
 # End Source File
 # Begin Source File
